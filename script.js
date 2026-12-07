@@ -77,7 +77,8 @@ document.addEventListener('keydown',function(event){
     button.addEventListener('click', function () { choose(item[0]); });
     controls.appendChild(button);
   });
-  footer.appendChild(panel);
+  document.body.appendChild(panel);
+  panel.style.cssText += 'position:fixed;bottom:1rem;left:1rem;right:1rem;z-index:1000;margin:0 auto;background:Canvas;color:CanvasText;box-shadow:0 2px 12px #0003;max-height:80vh;overflow:auto;';
   panel.hidden = choice === 'yes' || choice === 'no';
   settings.addEventListener('click', function () { panel.hidden = !panel.hidden; });
   if (choice === 'yes') start();
